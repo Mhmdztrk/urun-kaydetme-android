@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "575024957349",
+    "project_id": "urunkaydetme",
+    "storage_bucket": "urunkaydetme.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:575024957349:android:e3db28edec37c999b24a4c",
+        "android_client_info": {
+          "package_name": "com.example.urunkaydetme"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA-95XEmytQpGo5XnT831h-T6v7icr2GJY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
